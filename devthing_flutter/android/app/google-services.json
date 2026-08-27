@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "870055838194",
+    "project_id": "devthing",
+    "storage_bucket": "devthing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:870055838194:android:426eb0b7b6e92cce57eb6b",
+        "android_client_info": {
+          "package_name": "com.devthing.devthing_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "870055838194-c0l3r151jt32pkf816i4lu8fg8o4fa6l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRyFSdUlwD7Kz1qsLIe-ZxcEGVxSWBM-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "870055838194-c0l3r151jt32pkf816i4lu8fg8o4fa6l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
